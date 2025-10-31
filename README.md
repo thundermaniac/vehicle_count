@@ -137,5 +137,5 @@ cv2.imshow("YOLOv8 Tracking", frame_with_annotations)
 
 ## 🏁 Author
 
-**Developed by:** Cosai Hari  
+**Developed by:**  Hariharan S.M  
 **Frameworks:** Ultralytics YOLOv8, OpenCV, Shapely, Pillow  
